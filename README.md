@@ -191,7 +191,7 @@ ________________________________________
 ________________________________________
 🚀 How to Use
 1.	Clone the repository
-git clone https://github.com/DataGuru24434/Library_project_one.git
+git clone https://github.com/DataGuru24434/Library_Project_One.git
 2.	Import SQL scripts into MySQL/MariaDB.
 3.	Run queries to interact with the database.
 4.	Call stored procedures to issue and return books.
