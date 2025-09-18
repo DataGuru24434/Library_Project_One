@@ -74,6 +74,10 @@ CREATE TABLE return_status (
   return_book_isbn VARCHAR(50),
   FOREIGN KEY (return_book_isbn) REFERENCES books(isbn)
 );
+
+![ER Diagram]( https://github.com/DataGuru24434/Library_Project_One/blob/master/ER%20Diagram%20image.jpg?raw=true)
+
+
 ________________________________________
 2️⃣ CRUD Operations
 Create – Add a New Book
